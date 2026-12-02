@@ -1,66 +1,62 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-01T19:10:12+09:00",
+  "generated_at": "2026-12-02T22:11:09+09:00",
   "us": {
     "source": "cnn",
-    "as_of": "2026-12-01",
-    "score": 28.83,
+    "as_of": "2026-12-02",
+    "score": 35.23,
     "rating": "fear",
-    "prev_close": 29.09,
-    "w1": 10.96,
-    "m1": 26.32,
-    "y1": 22.09,
-    "delta": -0.26,
-    "streak": -2,
+    "prev_close": 34.97,
+    "w1": 20.91,
+    "m1": 19.39,
+    "y1": 23.26,
+    "delta": 0.26,
+    "streak": 6,
     "components": [
       {
         "key": "momentum",
         "name_ja": "モメンタム",
-        "score": 10.6,
-        "raw": -3.0135
+        "score": 12.2,
+        "raw": -2.2127
       },
       {
         "key": "strength",
         "name_ja": "株価の強さ",
-        "score": 29.2,
-        "raw": -6.7388
+        "score": 30.6,
+        "raw": -6.6323
       },
       {
         "key": "breadth",
         "name_ja": "市場の幅",
-        "score": 38.0,
-        "raw": 428.444
+        "score": 43.6,
+        "raw": 481.926
       },
       {
         "key": "put_call",
         "name_ja": "プット/コール",
-        "score": 33.2,
-        "raw": 0.8085
+        "score": 69.8,
+        "raw": 0.7372
       },
       {
         "key": "volatility",
         "name_ja": "ボラティリティ",
         "score": 50.0,
-        "raw": 21.3
+        "raw": 19.29
       },
       {
         "key": "junk_bond",
         "name_ja": "ジャンク債需要",
-        "score": 19.8,
-        "raw": 1.268
+        "score": 31.2,
+        "raw": 1.2457
       },
       {
         "key": "safe_haven",
         "name_ja": "安全資産需要",
-        "score": 22.6,
-        "raw": -2.8193
+        "score": 37.6,
+        "raw": -1.3142
       }
     ],
     "history": [
-      [
-        "2025-12-01",
-        22.09
-      ],
       [
         "2025-12-02",
         23.26
@@ -1059,11 +1055,15 @@
       ],
       [
         "2026-11-30",
-        29.09
+        30.03
       ],
       [
         "2026-12-01",
-        28.83
+        34.97
+      ],
+      [
+        "2026-12-02",
+        35.23
       ]
     ],
     "stale": false
