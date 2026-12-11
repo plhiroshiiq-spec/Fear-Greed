@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-11T16:43:08+09:00",
+  "generated_at": "2026-12-11T20:08:17+09:00",
   "us": {
     "source": "cnn",
     "as_of": "2026-12-11",
@@ -41,7 +41,7 @@
         "key": "volatility",
         "name_ja": "ボラティリティ",
         "score": 50.0,
-        "raw": 26.23
+        "raw": 25.74
       },
       {
         "key": "junk_bond",
