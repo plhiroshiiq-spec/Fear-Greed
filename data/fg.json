@@ -1,59 +1,59 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-29T12:58:42+09:00",
+  "generated_at": "2026-12-30T06:53:06+09:00",
   "us": {
     "source": "cnn",
-    "as_of": "2026-12-28",
-    "score": 52.29,
+    "as_of": "2026-12-29",
+    "score": 49.17,
     "rating": "neutral",
-    "prev_close": 54.29,
-    "w1": 43.26,
+    "prev_close": 52.29,
+    "w1": 48.89,
     "m1": 29.46,
-    "y1": 54.86,
-    "delta": -2.0,
-    "streak": -1,
+    "y1": 47.89,
+    "delta": -3.12,
+    "streak": -2,
     "components": [
       {
         "key": "momentum",
         "name_ja": "モメンタム",
-        "score": 18.4,
-        "raw": -1.6553
+        "score": 17.6,
+        "raw": -1.985
       },
       {
         "key": "strength",
         "name_ja": "株価の強さ",
-        "score": 51.8,
-        "raw": -5.0705
+        "score": 52.2,
+        "raw": -5.0461
       },
       {
         "key": "breadth",
         "name_ja": "市場の幅",
-        "score": 67.2,
-        "raw": 697.0026
+        "score": 73.6,
+        "raw": 739.2471
       },
       {
         "key": "put_call",
         "name_ja": "プット/コール",
-        "score": 91.2,
-        "raw": 0.7102
+        "score": 83.6,
+        "raw": 0.7251
       },
       {
         "key": "volatility",
         "name_ja": "ボラティリティ",
         "score": 50.0,
-        "raw": 15.43
+        "raw": 15.55
       },
       {
         "key": "junk_bond",
         "name_ja": "ジャンク債需要",
-        "score": 14.8,
-        "raw": 1.2757
+        "score": 16.6,
+        "raw": 1.2698
       },
       {
         "key": "safe_haven",
         "name_ja": "安全資産需要",
-        "score": 72.6,
-        "raw": 1.4953
+        "score": 50.6,
+        "raw": -0.4876
       }
     ],
     "history": [
@@ -1055,11 +1055,15 @@
       ],
       [
         "2026-12-24",
-        54.29
+        52.4
       ],
       [
         "2026-12-28",
         52.29
+      ],
+      [
+        "2026-12-29",
+        49.17
       ]
     ],
     "stale": false
