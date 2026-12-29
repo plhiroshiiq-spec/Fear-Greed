@@ -1,66 +1,62 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T10:44:06+09:00",
+  "generated_at": "2026-12-29T09:15:17+09:00",
   "us": {
     "source": "cnn",
-    "as_of": "2026-12-24",
-    "score": 54.29,
+    "as_of": "2026-12-28",
+    "score": 52.29,
     "rating": "neutral",
-    "prev_close": 48.74,
-    "w1": 37.4,
-    "m1": 10.96,
-    "y1": 58.0,
-    "delta": 5.55,
-    "streak": 1,
+    "prev_close": 54.29,
+    "w1": 43.26,
+    "m1": 29.46,
+    "y1": 54.86,
+    "delta": -2.0,
+    "streak": -1,
     "components": [
       {
         "key": "momentum",
         "name_ja": "モメンタム",
         "score": 18.4,
-        "raw": -1.5052
+        "raw": -1.6553
       },
       {
         "key": "strength",
         "name_ja": "株価の強さ",
-        "score": 52.2,
-        "raw": -5.0028
+        "score": 51.8,
+        "raw": -5.0705
       },
       {
         "key": "breadth",
         "name_ja": "市場の幅",
-        "score": 63.4,
-        "raw": 635.7135
+        "score": 67.2,
+        "raw": 697.0026
       },
       {
         "key": "put_call",
         "name_ja": "プット/コール",
-        "score": 98.0,
-        "raw": 0.6902
+        "score": 91.2,
+        "raw": 0.7102
       },
       {
         "key": "volatility",
         "name_ja": "ボラティリティ",
         "score": 50.0,
-        "raw": 14.82
+        "raw": 15.43
       },
       {
         "key": "junk_bond",
         "name_ja": "ジャンク債需要",
-        "score": 15.2,
-        "raw": 1.2749
+        "score": 14.8,
+        "raw": 1.2757
       },
       {
         "key": "safe_haven",
         "name_ja": "安全資産需要",
-        "score": 82.8,
-        "raw": 2.4136
+        "score": 72.6,
+        "raw": 1.4953
       }
     ],
     "history": [
-      [
-        "2025-12-26",
-        54.86
-      ],
       [
         "2025-12-29",
         47.89
@@ -1055,11 +1051,15 @@
       ],
       [
         "2026-12-23",
-        48.74
+        51.74
       ],
       [
         "2026-12-24",
         54.29
+      ],
+      [
+        "2026-12-28",
+        52.29
       ]
     ],
     "stale": false
